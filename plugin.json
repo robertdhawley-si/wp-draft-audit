@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wp-draft-audit",
+  "version": "0.1.0",
+  "description": "Read-only site audit and draft-only post/page workflow for WordPress sites via native REST API v2 and Application Passwords.",
+  "author": {
+    "name": "RUD Capital LLC",
+    "email": "r-d-hawley-hnm8xg+support@mail.grokbot.com"
+  },
+  "license": "MIT",
+  "keywords": ["wordpress", "cms", "drafts", "audit", "seo", "mcp"]
+}
