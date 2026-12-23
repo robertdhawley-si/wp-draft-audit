@@ -3,7 +3,7 @@ name: wp-draft-audit
 description: Audit a WordPress site and work with posts and pages as drafts only, using the wp-draft-audit MCP tools. Use when the user asks to review a WordPress site, list or read posts, pages, categories, or tags, or prepare draft content for a WordPress site.
 ---
 
-# WordPress draft audit
+# Draft Audit for WordPress
 
 Independent third-party plugin for WordPress by RUD Capital LLC, not affiliated with the WordPress Foundation or Automattic.
 
